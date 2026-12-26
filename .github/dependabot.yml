@@ -4,7 +4,10 @@ updates:
     directory: /
     schedule: { interval: monthly }
     groups: { all: { patterns: ["*"] } }
+    ignore:
+      # Must match the Node version we run on.
+      - { dependency-name: "@types/node", update-types: ["version-update:semver-major"] }
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: monthly }
-    groups: { actions: { patterns: ['*'] } }
+    groups: { actions: { patterns: ["*"] } }
