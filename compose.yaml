@@ -1,0 +1,19 @@
+services:
+  lanton:
+    image: ghcr.io/konrad2002/lanton:${VERSION:-latest}
+    container_name: lanton
+    restart: unless-stopped
+    # Needed to see which devices are in the network. Without it everything else still works,
+    # then replace this line with:  ports: ["${PORT:-80}:${PORT:-80}"]
+    network_mode: host
+    environment:
+      PORT: ${PORT:-80}
+      TZ: ${TZ:-Europe/Berlin}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      STEAM_API_KEY: ${STEAM_API_KEY:-}
+    volumes:
+      - ./data:/data
+    mem_limit: 512m
+    logging:
+      driver: json-file
+      options: { max-size: 5m, max-file: "3" }

@@ -1,0 +1,31 @@
+.wheel {
+  display: flex;
+  justify-content: center;
+}
+.wheel svg {
+  width: 100%;
+  max-width: 420px;
+}
+.wheel g {
+  transition: transform 7s cubic-bezier(0.12, 0.75, 0.1, 1);
+}
+.wheel text {
+  fill: #fff;
+  font-weight: 700;
+}
+.wheel-screen {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.wheel-screen .wheel,
+.wheel-screen svg {
+  height: 100%;
+  max-width: none;
+  width: auto;
+}
+.wheel-screen h1 {
+  font-size: calc(var(--u) * 8);
+  max-width: 45%;
+}

@@ -1,0 +1,217 @@
+.quiz-time {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 14px 0;
+}
+.quiz-time i {
+  height: 14px;
+  background: var(--accent);
+  transition: width 0.2s linear;
+}
+.quiz-time b {
+  font: 900 1.7em / 1 var(--head);
+}
+.quiz-time.hurry i {
+  background: var(--bad);
+}
+.quiz-options {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0;
+}
+.quiz-options .btn {
+  justify-content: flex-start;
+  text-align: left;
+  min-height: 62px;
+  font-size: 18px;
+  background: var(--c);
+  border-color: transparent;
+  color: #fff;
+}
+.quiz-options .btn b {
+  font: 900 1.5em / 1 var(--head);
+  width: 1.2em;
+}
+.quiz-options .btn span {
+  flex: 1;
+}
+.quiz-options .o0 {
+  --c: #1b64be;
+}
+.quiz-options .o1 {
+  --c: #a8430f;
+}
+.quiz-options .o2 {
+  --c: #00695c;
+}
+.quiz-options .o3 {
+  --c: #8a2f5c;
+}
+.quiz-options .o4 {
+  --c: #5b45b0;
+}
+.quiz-options .o5 {
+  --c: #6b5200;
+}
+.quiz-options .btn:disabled {
+  opacity: 1;
+}
+.quiz-options .mine {
+  outline: 4px solid var(--ink);
+}
+.quiz-options .wrong {
+  filter: saturate(0.2) brightness(0.6);
+}
+.quiz-options .right::after {
+  content: "✓";
+  font-weight: 900;
+  font-size: 1.4em;
+}
+.quiz-buzzer {
+  display: block;
+  width: min(300px, 78vw);
+  aspect-ratio: 1;
+  margin: 28px auto;
+  border: 0;
+  border-radius: 50%;
+  background: #d92d20;
+  box-shadow: 0 14px 0 #7a150d;
+  color: #fff;
+  font: 900 54px / 1 var(--head);
+  padding: 24px;
+  touch-action: manipulation;
+  user-select: none;
+}
+.quiz-buzzer:active,
+.quiz-buzzer.mine {
+  transform: translateY(12px);
+  box-shadow: 0 2px 0 #7a150d;
+}
+.quiz-buzzer:disabled:not(.mine) {
+  filter: saturate(0.2) brightness(0.7);
+  font-size: 32px;
+}
+.quiz-result {
+  font-size: 18px;
+}
+.quiz-teams {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0;
+}
+.quiz-teams span {
+  background: var(--team);
+  color: var(--team-ink);
+  padding: 0.35em 0.8em;
+  font: 800 1.25em / 1.2 var(--head);
+}
+.quiz-rank {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.quiz-rank li {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  padding: 0.4em 0;
+  border-bottom: 1px solid var(--line);
+}
+.quiz-rank span:nth-child(2) {
+  flex: 1;
+}
+.quiz-rank b {
+  font: 900 1.6em / 1 var(--head);
+}
+.quiz-rank em {
+  font-style: normal;
+  color: var(--accent);
+}
+.quiz-edit {
+  display: grid;
+  gap: 8px;
+}
+.quiz-edit .inline {
+  margin: 0;
+  align-items: center;
+}
+.quiz-edit input[type="radio"] {
+  width: 22px;
+  min-height: 22px;
+  flex: none;
+}
+.quiz-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.quiz-screen.center {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.quiz-screen > h1 {
+  font-size: calc(var(--u) * 5);
+  margin-bottom: calc(var(--u) * 1);
+}
+.quiz-screen.center > h1 {
+  font-size: calc(var(--u) * 11);
+}
+.quiz-screen.center > p {
+  font-size: calc(var(--u) * 2.4);
+}
+.quiz-screen .quiz-options {
+  grid-template-columns: 1fr 1fr;
+  gap: calc(var(--u) * 1.2);
+  flex: 1;
+  margin: calc(var(--u) * 1) 0;
+}
+.quiz-screen .quiz-options .btn {
+  font-size: calc(var(--u) * 2.5);
+  padding: 0 calc(var(--u) * 2);
+}
+.quiz-screen .quiz-options em {
+  font-style: normal;
+}
+.quiz-screen footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  font-size: calc(var(--u) * 1.9);
+}
+.quiz-screen .quiz-time {
+  font-size: calc(var(--u) * 2.2);
+}
+.quiz-screen .quiz-time i {
+  height: calc(var(--u) * 1.4);
+}
+.quiz-screen .quiz-rank {
+  columns: 2;
+  column-gap: calc(var(--u) * 5);
+  font-size: calc(var(--u) * 2.2);
+}
+.quiz-screen .quiz-rank li {
+  break-inside: avoid;
+}
+.quiz-buzzed,
+.quiz-solution {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--u) * 1);
+  font-size: calc(var(--u) * 2.2);
+}
+.quiz-buzzed b,
+.quiz-solution > b {
+  font: 900 calc(var(--u) * 7) / 1 var(--head);
+}
+.quiz-solution span {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}

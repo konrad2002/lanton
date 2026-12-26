@@ -1,0 +1,13 @@
+{
+  "id": "predictions",
+  "name": "Tippspiel",
+  "description": "Tippe auf die Sieger der Matches. Wer gegen die Mehrheit richtig liegt, bekommt mehr.",
+  "version": "1.0.0",
+  "icon": "🔮",
+  "enabledByDefault": true,
+  "pages": { "guest": true, "screen": true, "admin": false },
+  "settings": [
+    { "key": "base", "label": "Tipppunkte für einen richtigen Tipp", "type": "number", "default": 10 },
+    { "key": "ownMatch", "label": "Eigene Matches dürfen getippt werden", "type": "boolean", "default": true }
+  ]
+}

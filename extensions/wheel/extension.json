@@ -1,0 +1,9 @@
+{
+  "id": "wheel",
+  "name": "Glücksrad",
+  "description": "Lost Leute, Spiele oder eigene Einträge auf dem Beamer aus",
+  "version": "1.0.0",
+  "icon": "🎡",
+  "enabledByDefault": true,
+  "pages": { "guest": false, "screen": true, "admin": true }
+}

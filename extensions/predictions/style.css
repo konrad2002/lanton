@@ -1,0 +1,34 @@
+.tip-match {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.tip-match .choices {
+  margin-top: 10px;
+}
+.tip-rank {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.tip-rank li {
+  display: flex;
+  gap: 0.8em;
+  align-items: center;
+  padding: 0.5em 0;
+  border-bottom: 1px solid var(--line);
+  break-inside: avoid;
+}
+.tip-rank span:nth-child(2) {
+  flex: 1;
+}
+.tip-rank b {
+  font: 900 1.8em / 1 var(--head);
+}
+.tip-screen .tip-rank {
+  columns: 2;
+  column-gap: calc(var(--u) * 5);
+  font-size: calc(var(--u) * 2.2);
+}
+.tip-now {
+  font-size: calc(var(--u) * 2.2);
+}
